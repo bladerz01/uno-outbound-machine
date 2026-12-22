@@ -1,0 +1,7 @@
+account_id,company,domain,status,last_contacted_at,owner,notes
+acc-001,Northstar Pay,northstarpay.io,prospect,,andrei,Matches EU mid-market ICP
+acc-002,Kestrel Data,kestreldata.dev,prospect,,andrei,Developer platform Series A
+acc-003,Signalforge,signalforge.ai,prospect,,andrei,Explicit Claude Code pain post
+acc-004,ExistingCustomer Inc,existingcustomer.example,customer,2026-12-01,mikhail,Never pitch cold
+acc-005,RivalSandbox,rivalsandbox.example,competitor,,system,Blocked competitor domain
+acc-006,OldLead Labs,oldlead.example,contacted_recent,2026-12-15,andrei,Wait 30 days before follow-up
